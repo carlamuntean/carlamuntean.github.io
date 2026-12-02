@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Carla Muntean studies how capabilities are organised inside AI models and how interpretability can help predict and change model behaviour, improve performance and advance AI safety.">
+  <title>Carla Muntean | Mechanistic Interpretability</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden><span class="theme-icon" aria-hidden="true"></span></button>
+  <div class="wrapper">
+    <header class="profile">
+      <div class="avatar"><img src="assets/carla.webp" alt="Carla Muntean at her Cambridge graduation" width="151" height="151"></div>
+      <h1>Carla Muntean</h1>
+      <div class="position">Machine learning researcher</div>
+      <div class="qualification">MPhil, University of Cambridge</div>
+      <div class="social">
+        <a href="https://github.com/carlamuntean" aria-label="GitHub profile" title="GitHub (@carlamuntean)"><span class="github" aria-hidden="true"></span></a>
+        <a href="https://scholar.google.com/citations?user=lBxWj8cAAAAJ" aria-label="Google Scholar profile" title="Google Scholar profile"><span class="scholar" aria-hidden="true"></span></a>
+        <a href="https://www.linkedin.com/in/carlamuntean" aria-label="LinkedIn profile" title="LinkedIn profile"><span class="linkedin" aria-hidden="true"></span></a>
+        <a href="https://x.com/carlammuntean" aria-label="X profile" title="X (@carlammuntean)"><span class="x-mark" aria-hidden="true">𝕏</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" aria-labelledby="about-me">
+        <h2 id="about-me">About Me</h2>
+        <p>My research interests lie at the intersection of <strong>mechanistic interpretability, representation learning and the theory of deep learning</strong>. I study how capabilities are organised inside neural networks. When a model learns a new task, which computations can it reuse, and which must it learn? Understanding what different capabilities share could help us predict how a model will generalise and what else will change when we intervene to improve its performance or prevent unsafe behaviour.</p>
+
+        <p>I completed an MPhil in Machine Learning at the University of Cambridge under the supervision of <a href="https://www.cl.cam.ac.uk/~pl219/">Professor Pietro Liò</a>. My dissertation explored how the geometry of a network’s activations could help trace a concept across layers. I previously earned a BSc (Hons) in Mathematics and Computer Science at the University of Manchester.</p>
+
+        <p id="community">I’ve worked at Microsoft, JPMC and DataStax-IBM, and helped organise the <a href="https://sites.google.com/view/wicv-cvpr-2025/home">Women in Computer Vision workshop at CVPR 2025</a> and its mentoring activities.</p>
+      </section>
+
+      <section aria-labelledby="research">
+        <h2 id="research">Research Agenda</h2>
+        <p>My long-term goal is to help develop a theory of how neural networks acquire capabilities. Such a theory should explain why a capability emerges at a particular point in training and where the limits of its generalisation lie.</p>
+        <ol>
+          <li><p><strong>Causal interpretability.</strong> I’m interested in why seemingly unrelated abilities sometimes develop together. One possibility is that both rely on a computation the model has learned only once. A causal account should tell us when changing that computation will affect both abilities and when their responses will diverge.</p></li>
+          <li><p><strong>Scalable tools for investigation.</strong> If we identify a mechanism in one network, can we recognise it in another trained on different data or with a different architecture? I would like researchers to be able to trace a mechanism through training and use what they learn to make predictions across model sizes and modalities.</p></li>
+          <li><p><strong>Actionable interpretability.</strong> An explanation of a model failure becomes useful when it predicts another setting in which the same failure could occur. For AI safety, I would like to take this a step further and identify changes that prevent a harmful behaviour while preserving useful capabilities that draw on some of the same computations.</p></li>
+        </ol>
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>
