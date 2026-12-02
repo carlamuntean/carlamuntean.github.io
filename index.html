@@ -31,7 +31,7 @@
     <main>
       <section id="about" aria-labelledby="about-me">
         <h2 id="about-me">About Me</h2>
-        <p>My research interests lie at the intersection of <strong>mechanistic interpretability, representation learning and the theory of deep learning</strong>. I study how capabilities are organised inside neural networks. If two abilities rely on the same computation, can we predict when they will fail together? I want to understand these dependencies well enough to anticipate how a model will behave in a new setting and to change one behaviour while preserving others.</p>
+        <p>My research interests lie at the intersection of <strong>mechanistic interpretability, representation learning and the theory of deep learning</strong>. I study how capabilities are organised inside neural networks. Abilities that rely on the same computation may also share a point of failure. I want to understand these dependencies well enough to anticipate how a model will behave in a new setting and to change one behaviour while preserving others.</p>
 
         <p>I completed my MPhil in Machine Learning at the University of Cambridge, where my supervisor was <a href="https://www.cl.cam.ac.uk/~pl219/">Professor Pietro Liò</a>. For my dissertation, I explored whether the geometry of a network’s activations could help me trace how it represents a concept from one layer to the next. Before Cambridge, I earned a BSc (Hons) in Mathematics and Computer Science at the University of Manchester.</p>
 
@@ -42,9 +42,9 @@
         <h2 id="research">Research Agenda</h2>
         <p>In the long run, I’d like to understand why networks trained in different ways sometimes discover similar solutions, and when that similarity tells us something about how they will behave.</p>
         <ol>
-          <li><p><strong>Causal interpretability.</strong> A model can recognise that one object is inside another in a photograph and infer the same relation from a written description. Does it use a common representation of containment? One test would be to alter a candidate representation and see whether both judgements change in the predicted direction.</p></li>
-          <li><p><strong>Scalable tools for investigation.</strong> I’d like to build tools that can follow a computation as it emerges during training and recognise it in another network. The geometry of learned representations offers a starting point. Which relationships persist across models, and when does that shared structure explain why they generalise in similar ways?</p></li>
-          <li><p><strong>Actionable interpretability.</strong> For AI safety, I want to anticipate failures that are hard to see in ordinary evaluations. An agent might coordinate well with a familiar partner because the two share a convention. Could we identify that dependence before the agent meets a new partner, and predict which change would help it adapt?</p></li>
+          <li><p><strong>Causal interpretability.</strong> A model can recognise that one object is inside another in a photograph and infer the same relation from a written description. A shared representation of containment could support both judgements. One test would be to alter a candidate representation and see whether both judgements change in the predicted direction.</p></li>
+          <li><p><strong>Scalable tools for investigation.</strong> I’d like to build tools that can follow a computation as it emerges during training and recognise it in another network. The geometry of learned representations offers a starting point. I want to identify relationships that persist across models and test whether they predict similar patterns of generalisation.</p></li>
+          <li><p><strong>Actionable interpretability.</strong> For AI safety, I want to anticipate failures that are hard to see in ordinary evaluations. An agent might coordinate well with a familiar partner because the two share a convention. My aim is to identify that dependence early enough to predict which changes would help the agent adapt to a new partner.</p></li>
         </ol>
       </section>
 
