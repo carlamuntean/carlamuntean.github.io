@@ -49,6 +49,8 @@ body {
   text-align: center;
   -webkit-font-smoothing: subpixel-antialiased;
 }
+.avatar { margin: 0 0 12px; }
+.avatar figcaption { color: var(--subtle); font-size: .9rem; line-height: 1.3; }
 .avatar img {
   width: 65%;
   height: auto;
