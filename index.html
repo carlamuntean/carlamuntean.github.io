@@ -31,7 +31,7 @@
     <main>
       <section id="about" aria-labelledby="about-me">
         <h2 id="about-me">About Me</h2>
-        <p>My research interests lie at the intersection of <strong>mechanistic interpretability, representation learning and the theory of deep learning</strong>. I study how neural networks organise what they learn and how their internal computations give rise to different capabilities. I’m particularly interested in what that structure can tell us about behaviour. Can we predict how a model will respond in a new setting, or what will happen to its other abilities when we try to improve one of them?</p>
+        <p>My research interests lie at the intersection of <strong>mechanistic interpretability, representation learning and the theory of deep learning</strong>. I study how capabilities are organised inside neural networks. If two abilities rely on the same computation, can we predict when they will fail together? I want to understand these dependencies well enough to anticipate how a model will behave in a new setting and to change one behaviour while preserving others.</p>
 
         <p>I completed my MPhil in Machine Learning at the University of Cambridge, where my supervisor was <a href="https://www.cl.cam.ac.uk/~pl219/">Professor Pietro Liò</a>. For my dissertation, I explored whether the geometry of a network’s activations could help me trace how it represents a concept from one layer to the next. Before Cambridge, I earned a BSc (Hons) in Mathematics and Computer Science at the University of Manchester.</p>
 
@@ -40,11 +40,11 @@
 
       <section aria-labelledby="research">
         <h2 id="research">Research Agenda</h2>
-        <p>In the long run, I’d like to understand how a model acquires a new capability during training. Which computations did it already have, and which did it need to learn? Three aspects of this question interest me most.</p>
+        <p>In the long run, I’d like to understand why networks trained in different ways sometimes discover similar solutions, and when that similarity tells us something about how they will behave.</p>
         <ol>
-          <li><p><strong>Causal interpretability.</strong> I’m curious about abilities that seem unrelated but emerge together during training. One possibility is that the model has learned a computation it can use for both tasks. I want to understand when that happens and whether a shared mechanism can explain why the two abilities develop together.</p></li>
-          <li><p><strong>Scalable tools for investigation.</strong> When two models give the same answer, do they arrive at it in the same way? I’d like to build tools that let us follow a computation as it develops in one model and recognise its counterpart in another, even when the models differ in size, architecture or training data.</p></li>
-          <li><p><strong>Actionable interpretability.</strong> For AI safety, I’m interested in what we can learn from a failure before we encounter it again. If we understand why a model behaved unsafely in one setting, I’d like to be able to predict where else it might do so and change that behaviour while preserving the capabilities that people rely on.</p></li>
+          <li><p><strong>Causal interpretability.</strong> A model can recognise that one object is inside another in a photograph and infer the same relation from a written description. Does it use a common representation of containment? One test would be to alter a candidate representation and see whether both judgements change in the predicted direction.</p></li>
+          <li><p><strong>Scalable tools for investigation.</strong> I’d like to build tools that can follow a computation as it emerges during training and recognise it in another network. The geometry of learned representations offers a starting point. Which relationships persist across models, and when does that shared structure explain why they generalise in similar ways?</p></li>
+          <li><p><strong>Actionable interpretability.</strong> For AI safety, I want to anticipate failures that are hard to see in ordinary evaluations. An agent might coordinate well with a familiar partner because the two share a convention. Could we identify that dependence before the agent meets a new partner, and predict which change would help it adapt?</p></li>
         </ol>
       </section>
 
